@@ -6,5 +6,5 @@ import { OrderStatus } from 'generated/prisma/enums';
 export class PaginationOrderDto extends PaginationDto {
   @IsOptional()
   @IsEnum(OrderStatusList, { message: `Valid status are ${OrderStatusList}` })
-  status: OrderStatus;
+  status?: OrderStatus;
 }

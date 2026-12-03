@@ -3,13 +3,13 @@ import { IsNumber, IsPositive } from 'class-validator';
 export class OrderItemDto {
   @IsNumber()
   @IsPositive()
-  productId: number;
+  productId!: number;
 
   @IsNumber()
   @IsPositive()
-  quantity: number;
+  quantity!: number;
 
   @IsNumber()
   @IsPositive()
-  price: number;
+  price!: number;
 }
