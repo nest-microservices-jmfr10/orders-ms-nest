@@ -9,8 +9,11 @@ export class OrdersService {
   constructor(private prisma: PrismaService) {}
 
   create(createOrderDto: CreateOrderDto) {
-    const order = this.prisma.order.create({ data: createOrderDto });
-    return order;
+    // const order = this.prisma.order.create({ data: createOrderDto });
+    return {
+      service: 'orders microservice',
+      createOrderDto,
+    };
   }
 
   async findAll(paginationOrderDto: PaginationOrderDto) {
